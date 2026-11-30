@@ -1,12 +1,12 @@
 {
     "schema": 1,
-    "feed_version": "2026.11.23",
-    "generated_at": "2026-11-23T18:24:41+00:00",
+    "feed_version": "2026.11.30",
+    "generated_at": "2026-11-30T19:27:39+00:00",
     "min_plugin_version": "1.0.0",
     "artifacts": {
         "waf_rules": {
             "url": "https://cdn.jsdelivr.net/gh/Digital-Pixel-Web/dpxl-shield-rules@main/dist/waf-rules.json",
-            "sha256": "2884116460fbf8fc789ad0a98750f855f1106e4e070213a0e575206c5eca6b11",
+            "sha256": "764e6cdddbd23c64d4939d5055fd472093aff81eb50e521debf7b0e9c5d97dd4",
             "size": 4668,
             "rules_count": 8
         },
@@ -18,5 +18,5 @@
             "source": "dbip"
         }
     },
-    "signature": "krMOe1H602gwnsDLc83eKccx7QUeIvVNgo5W1KeIXmOSvIkHNI7VJGof1UfdkZkNcmrNIfQfjU8WVMHKEM/FAw=="
+    "signature": "fhjX/CgKxuA6KD9XgwWbaO9oOKQM7+L41K1gV66eUItac0kBl8BW4nJ0JaLKREFB+RS5OIlumJY/cZgVXpk5AA=="
 }
